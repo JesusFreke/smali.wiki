@@ -25,6 +25,8 @@ It is currently in "alpha" release, and is in active development.
   * Choosing sdk
 * Wizard for importing an apk as a new project
 * "Smali Class" entry in "New..." context menu
+* Show all registers with a value in "locals" pane
+* Ability to set the value of a register in "watch" pane
 
 ###Potential Features
 * Compile support for mixed smali+java projects
