@@ -2,6 +2,8 @@ smalidea is a smali language plugin for [IntelliJ IDEA](https://www.jetbrains.co
 
 It is currently in "alpha" release, and is in active development.
 
+[![](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)
+
 ##Features
 ###Current Features
 * Syntax Highlighting/Syntax Errors
@@ -47,6 +49,4 @@ Note: Single-instruction stepping is only supported in IDEA 14.1 and greater, an
 8. In IDEA, Create a new "Remote" debug configuration (Run->Edit Configurations), and change the debug port to 8700
 9. Run->Debug
 10. The application should pause if/when the breakpoint is hit, at which point you can single step, add watches, etc.
-
-[![](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)
 
