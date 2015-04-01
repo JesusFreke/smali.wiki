@@ -47,3 +47,4 @@ Note: Single-instruction stepping is only supported in IDEA 14.1 and greater, an
 8. Run->Debug
 9. The application should pause if/when the breakpoint is hit, at which point you can single step, add watches, etc.
 
+![](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)
