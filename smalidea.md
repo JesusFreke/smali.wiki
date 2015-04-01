@@ -37,15 +37,16 @@ It is currently in "alpha" release, and is in active development.
 
 Note: Single-instruction stepping is only supported in IDEA 14.1 and greater, and any future version of Android Studio based on IDEA 14.1 or greater. In earlier versions, attempting to single step will step to the next .line directive, instead of stepping to the next instruction.
 
-1. Manually disassemble an application using baksmali into some directory
-2. In IDEA, import a new project, and select the directory containing the smali files
+1. Manually disassemble an application using baksmali into a "src" subdirectory of a new project directory, e.g. `baksmali myapp.apk -o ~/projects/myapp/src`
+2. In IDEA, import a new project, and select the project directory. e.g. `~/projects/myapp`
 3. Use the "Create project from existing sources" option when importing the project
-4. Once the project has been created, open a smali file and place a breakpoint
-5. Install/start the application on the device
-6. Run ddms, and select the application's process
-7. In IDEA, Create a new "Remote" debug configuration (Run->Edit Configurations), and change the debug port to 8700
-8. Run->Debug
-9. The application should pause if/when the breakpoint is hit, at which point you can single step, add watches, etc.
+4. Once the project has been created, right click on the src directory and select "Mark Directory As->Sources Root"
+5. Open the project settings and select/create an appropriate JDK
+6. Install/start the application on the device
+7. Run ddms, and select the application's process
+8. In IDEA, Create a new "Remote" debug configuration (Run->Edit Configurations), and change the debug port to 8700
+9. Run->Debug
+10. The application should pause if/when the breakpoint is hit, at which point you can single step, add watches, etc.
 
 [![](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)
 
