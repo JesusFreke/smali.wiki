@@ -30,7 +30,7 @@ It is currently in "alpha" release, and is in active development.
 
 ## Installation
 1. Download the latest smalidea zip file from the [Bitbucket download page](https://bitbucket.org/JesusFreke/smali/downloads)
-2. In IDEA/AS, go to Settings->Plugins and click the "Install plugin from disk" button, selecting the downloading smalidea zip file
+2. In IDEA/AS, go to Settings->Plugins and click the "Install plugin from disk" button, selecting the downloaded smalidea zip file
 3. Click "Apply" and restart IDEA/AS
 4. ???
 5. Profit!
