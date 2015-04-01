@@ -20,6 +20,11 @@ It is currently in "alpha" release, and is in active development.
 * Auto-complete (instruction names, class/method/field references, etc.)
 * Compile support for smali-only projects
 * Robust error detection (e.g. full bytecode verification)
+* Smoother project import process
+  * Automatic detection of source directory
+  * Choosing sdk
+* Wizard for importing an apk as a new project
+* "Smali Class" entry in "New..." context menu
 
 ###Potential Features
 * Compile support for mixed smali+java projects
