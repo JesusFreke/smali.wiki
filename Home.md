@@ -1,1 +1,1 @@
-[SmaliBaksmali20] - Details on the 2.0 release of smali/baksmali
+[Smali/Baksmali 2.0](https://github.com/JesusFreke/smali/wiki/Smali-Baksmali-2.0) - Details on the 2.0 release of smali/baksmali
