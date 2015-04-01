@@ -1,1 +1,1 @@
-SmaliBaksmali20 - Details on the 2.0 release of smali/baksmali
+[SmaliBaksmali20] - Details on the 2.0 release of smali/baksmali
