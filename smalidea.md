@@ -30,7 +30,6 @@ It is currently in "alpha" release, and is in active development.
 * "Smali Class" entry in "New..." context menu
 * Show all registers with a value in "locals" pane
 * Ability to set the value of a register in "watch" pane
-* , similar to [this implementation in go's plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/pull/909/commits)
 
 ###Potential Features
 * Compile support for mixed smali+java projects
