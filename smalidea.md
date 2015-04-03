@@ -16,6 +16,8 @@ It is currently in "alpha" release, and is in active development.
 * Find Usages
 * Renaming
 * Referencing smali classes from java code (except it can't actually be compiled, yet)
+* Issue reporting - easily create a new github issue from the error dialog
+  * [![](https://raw.githubusercontent.com/wiki/JesusFreke/smali/error.png)](https://raw.githubusercontent.com/wiki/JesusFreke/smali/error.png)
 
 ###Planned Features
 * Auto-complete (instruction names, class/method/field references, etc.)
@@ -28,7 +30,7 @@ It is currently in "alpha" release, and is in active development.
 * "Smali Class" entry in "New..." context menu
 * Show all registers with a value in "locals" pane
 * Ability to set the value of a register in "watch" pane
-* Easy issue reporting, similar to [this implementation in go's plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/pull/909/commits)
+* , similar to [this implementation in go's plugin](https://github.com/go-lang-plugin-org/go-lang-idea-plugin/pull/909/commits)
 
 ###Potential Features
 * Compile support for mixed smali+java projects
