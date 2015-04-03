@@ -12,6 +12,7 @@ It is currently in "alpha" release, and is in active development.
   * Instruction level single stepping
   * Adding watches for arbitrary (non-named) registers
   * Full java-style expression support in locals window, etc. while debugging
+* Go to Definition
 * Find Usages
 * Renaming
 * Referencing smali classes from java code (except it can't actually be compiled, yet)
