@@ -34,6 +34,7 @@ It is currently in "alpha" release, and is in active development.
 ###Potential Features
 * Compile support for mixed smali+java projects
 * "Introduce new register" intention
+* Import (and deodex) device framework as new module (or new sdk??)
 * Expose register type analysis data
   * Show the expected type of a register at any point
   * Find locations where the register's value could have been set
