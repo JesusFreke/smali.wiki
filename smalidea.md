@@ -1,5 +1,7 @@
 smalidea is a smali language plugin for [IntelliJ IDEA](https://www.jetbrains.com/idea/)/[Android Studio](http://developer.android.com/sdk/index.html)
 
+###[DOWNLOAD](https://bitbucket.org/JesusFreke/smali/downloads)###
+
 It is currently in "alpha" release, and is in active development.
 
 [![](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)
