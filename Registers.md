@@ -23,7 +23,7 @@ For static methods it's the same thing, except there isn't an implicit `this` ar
 There are two naming schemes for registers - the normal _v_ naming scheme and the _p_ naming scheme for parameter registers. The first register in the _p_ naming scheme is the first parameter register in the method. So let's go back to the previous example of a method with 3 arguments and 5 total registers. The following table shows the normal _v_ name for each register, followed by the _p_ name for the parameter registers
 
 | v0 | | the first local register |
-|:---|:|:-------------------------|
+|:---|:---|:-------------------------|
 | v1 |  | the second local register |
 | v2 | p0 | the first parameter register |
 | v3 | p1 | the second parameter register |
