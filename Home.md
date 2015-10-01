@@ -8,7 +8,7 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
-**2015-09-30** v2.1.0 is out! This adds support for deodexing Art oat files on Marshmallow+. See [DeodexInstructions](https://github.com/JesusFreke/smali/wiki/DeodexInstructions) for more info.
+**2015-09-30** v2.1.0 is out! This adds support for deodexing Art oat files from Marshmallow+ devices. See [DeodexInstructions](https://github.com/JesusFreke/smali/wiki/DeodexInstructions) for more info.
 
 **2015-09-24** v2.0.8 is out! This is a bugfix release.
 
