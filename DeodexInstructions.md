@@ -1,5 +1,47 @@
 # Introduction #
 
+As of v2.1.0, baksmali now supports deodexing ART oat files. The minimum supported oat version is 56, which should generally correspond to Android 6.0. oat files earlier than this (e.g. Lollipop) are explicitly not supported, due to some potential issues related to field ordering.
+
+You can run baksmali on an oat file to get a list of all the odex files in it.
+
+```
+> adb pull /system/framework/arm/boot.oat boot.oat
+> baksmali boot.oat
+boot.oat contains multiple dex files. You must specify which one to disassemble with the -e option
+Valid entries include:
+/system/framework/core-libart.jar
+/system/framework/conscrypt.jar
+/system/framework/okhttp.jar
+/system/framework/core-junit.jar
+/system/framework/bouncycastle.jar
+/system/framework/ext.jar
+/system/framework/framework.jar
+/system/framework/framework.jar:classes2.dex
+/system/framework/telephony-common.jar
+/system/framework/voip-common.jar
+/system/framework/ims-common.jar
+/system/framework/mms-common.jar
+/system/framework/android.policy.jar
+/system/framework/apache-xml.jar
+```
+
+To deodex one of the framework jars in boot.oat:
+```
+> adb pull /system/framework/arm/boot.oat /tmp/framework/boot.oat
+> baksmali -x -c boot.oat -d /tmp/framework -e /system/framework/framework.jar /tmp/framework/boot.oat -o framework
+```
+
+Or, to deodex an application oat:
+```
+> adb pull /system/framework/arm/boot.oat /tmp/framework/boot.oat
+> adb pull /system/app/Calculator/oat/arm/Calculator.odex Calculator.odex
+> baksmali -x -c boot.oat -d /tmp/framework Calculator.odex -o Calculator
+```
+
+Note that the -a option is not needed when deodexing oat files. Instead, baksmali uses the version from the oat file.
+
+---
+
 As of v1.4.0, deodexing has been greatly simplified. You should no longer need to specify additional classpath entries via the -c option.
 
 Deodexing is now as simple as
@@ -9,7 +51,6 @@ baksmali -a <api_level> -x <odex_file> -d <framework_dir>
 ```
 
 If you find that you have to use the -c option for something, please let me know so I can look into it (and hopefully fix it).
-
 
 # General information about odex files #
 
