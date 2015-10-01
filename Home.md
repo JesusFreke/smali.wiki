@@ -3,11 +3,22 @@ smali/baksmali is an assembler/disassembler for the dex format used by dalvik, A
 
 The names "smali" and "baksmali" are the Icelandic equivalents of "assembler" and "disassembler" respectively. Why Icelandic you ask? Because dalvik was named for an Icelandic fishing village.
 
-Curious what the smali format looks like? Here's a quick [HelloWorld example](http://code.google.com/p/smali/source/browse/examples/HelloWorld/HelloWorld.smali) to whet your appetite.
+Curious what the smali format looks like? Here's a quick [HelloWorld example](https://github.com/JesusFreke/smali/wiki/DeodexInstructions) to whet your appetite.
 
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2015-09-30** v2.1.0 is out! This adds support for deodexing Art oat files on Marshmallow+. See [DeodexInstructions](https://github.com/JesusFreke/smali/wiki/DeodexInstructions) for more info.
+
+**2015-09-24** v2.0.8 is out! This is a bugfix release.
+
+**2015-04-30** v2.0.6 is out! Bugfixes, etc.
+* Fixes a bug with parameter annotations (credit: Jiri Hrushka)
+* Improves the build experience when dx is not on path
+* baksmali should be working correctly on windows 8.1 now
+* Fixes for the deodexerant makefile (credit: Victor Kaiser-Pendergrast)
+* Various other bugfixes, etc. (thanks to Rover12421 for a handful of small fixes)
+
 **2015-01-20** v2.0.5 is out! It fixes a multi-threading issue in baksmali in 2.0.4, and it switches the default for implicit references to no-implicit-references, for better backwards compatibility.
 
 **2015-01-20** The v2.0.4 release is faulty. The download has been removed, and a fixed v2.0.5 will be released shortly.
