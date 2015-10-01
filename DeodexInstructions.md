@@ -1,6 +1,6 @@
 # Introduction #
 
-As of v2.1.0, baksmali now supports deodexing ART oat files. The minimum supported oat version is 56, which should generally correspond to Android 6.0. oat files earlier than this (e.g. Lollipop) are explicitly not supported, due to some potential issues related to field ordering.
+As of v2.1.0, baksmali now supports deodexing ART oat files. The minimum supported oat version is 56, which should generally correspond to Android 6.0/Marshmallow. oat files earlier than this (e.g. Lollipop) are explicitly not supported, due to some potential issues related to field ordering.
 
 You can run baksmali on an oat file to get a list of all the odex files in it.
 
