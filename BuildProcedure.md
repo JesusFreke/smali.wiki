@@ -10,7 +10,7 @@ Everything else should be downloaded by gradle/gradlew
 # Build Procedure #
 
 ```
-git clone https://code.google.com/p/smali/
+git clone https://github.com/JesusFreke/smali.git
 cd smali
 ./gradlew build
 ```
