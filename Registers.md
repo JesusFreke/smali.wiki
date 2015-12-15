@@ -4,7 +4,7 @@ In dalvik's bytecode, registers are always 32 bits, and can hold any type of val
 
 # Specifying the number of registers in a method #
 
-There are two ways to specify how many registers are available in a method. the .registers directive specifies the **total** number of registers in the method, while the alternate .locals directive specifies the number of **non-parameter** registers in the method. The total number of registers would also include however many registers are needed to hold the method parameters.
+There are two ways to specify how many registers are available in a method. the .registers directive specifies the **total** number of registers in the method, while the alternate .locals directive specifies the number of **non-parameter** registers in the method. The total number of registers would therefore include the registers needed to hold the method parameters.
 
 # How method parameters are passed into a method #
 
