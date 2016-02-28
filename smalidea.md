@@ -6,6 +6,9 @@ It is currently in "alpha" release, and is in active development.
 
 [![](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)
 
+##News
+* 2016-02-27 - v0.03 is out. This is mostly a stability/bug fix release, with no significant new functionality.
+
 ##Features
 ###Current Features
 * Syntax Highlighting/Syntax Errors
