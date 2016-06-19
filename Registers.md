@@ -22,8 +22,9 @@ For static methods it's the same thing, except there isn't an implicit `this` ar
 
 There are two naming schemes for registers - the normal _v_ naming scheme and the _p_ naming scheme for parameter registers. The first register in the _p_ naming scheme is the first parameter register in the method. So let's go back to the previous example of a method with 3 arguments and 5 total registers. The following table shows the normal _v_ name for each register, followed by the _p_ name for the parameter registers
 
-| v0 | | the first local register |
+| Local | Param | |
 |:---|:---|:-------------------------|
+| v0 | | the first local register |
 | v1 |  | the second local register |
 | v2 | p0 | the first parameter register |
 | v3 | p1 | the second parameter register |
@@ -47,8 +48,9 @@ Note: by default baksmali will use the _p_ naming scheme for parameter registers
 
 As mentioned previously, long and double primitives (J and D respectively) are 64 bit values, and require 2 registers. This is important to keep in mind when you are referencing method arguments. For example, let's say you have a (non-static) method  LMyObject;->MyMethod(IJZ)V. The parameters to the method are LMyObject;, int, long, bool. So this method would require 5 registers for all of its parameters.
 
+| Register | Type |
+|:---------|:-----|
 | p0 | this |
-|:---|:-----|
 | p1 | I |
 | p2, p3 | J |
 | p4 | Z |
