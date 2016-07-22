@@ -36,6 +36,7 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
   * Changed short option for --check-package-private-access to -k (from -K) (thanks to yyjdelete for noticing/reporting a problem with an interim change related to this)
   * Added the ability to disassemble a file other than classes.dex within an apk (credit: Connor Tumbleson/iBotPeaches)
   * other misc bugfixes, etc.
+
 **2014-01-17** v2.0.3 is out
   * More bugs being slaughtered in this release. Notably, smali's memory footprint should now be reduced, although it's still a good idea to use -JXmx512m when using multiple threads.
   * We also managed to sneak in some new features as well. Thanks to [whydoubt](https://github.com/whydoubt), it's now possible to add a comment with the resource name when a resource id is referenced in the bytecode as a constant, using the new -i flag.
