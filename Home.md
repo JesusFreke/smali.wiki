@@ -3,7 +3,7 @@ smali/baksmali is an assembler/disassembler for the dex format used by dalvik, A
 
 The names "smali" and "baksmali" are the Icelandic equivalents of "assembler" and "disassembler" respectively. Why Icelandic you ask? Because dalvik was named for an Icelandic fishing village.
 
-Curious what the smali format looks like? Here's a quick [HelloWorld example](https://github.com/JesusFreke/smali/wiki/DeodexInstructions) to whet your appetite.
+Curious what the smali format looks like? Here's a quick [HelloWorld example](https://github.com/JesusFreke/smali/blob/master/examples/HelloWorld/HelloWorld.smali) to whet your appetite.
 
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
