@@ -16,5 +16,5 @@ A few things to note
   * `baksmali list classes app.apk` to list all classes in an apk/dex/etc.
   * `baksmali list methods app.apk | wc -l` to get a count of the number of methods currently used by the dex file
 * v2.2 supports deodexing oat files from Nougat, and includes a number of bugfixes for Marshmallow as well
-
+* There were a few breaking API changes in dexlib2, etc. So if you plan to upgrade your tool to dexlib2 v2.2, you can expect that you'll need to fix a few things.
 
