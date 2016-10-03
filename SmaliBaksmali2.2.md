@@ -15,5 +15,6 @@ A few things to note
   * `baksmali list dex boot.oat` to list all the dex entries in an oat file (works with apks too)
   * `baksmali list classes app.apk` to list all classes in an apk/dex/etc.
   * `baksmali list methods app.apk | wc -l` to get a count of the number of methods currently used by the dex file
+* v2.2 supports deodexing oat files from Nougat, and includes a number of bugfixes for Marshmallow as well
 
 
