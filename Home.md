@@ -8,6 +8,12 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2016-10-02** v2.2b1 is out!
+* A completely new CLI
+* Support for N deodexing
+* This is a beta release. If you see something wonky or not working, [file bugs](https://github.com/JesusFreke/smali/issues)!
+* More info on the [wiki page for v2.2](https://github.com/JesusFreke/smali/wiki/SmaliBaksmali2.2)
+
 **2016-07-16** v2.1.3 is out. This is another minor bugfix version.
 
 **2016-04-08** v2.1.2 is out. This has a few bugfixes, and adds initial support for the new "037" dex format, courtesy of Alex Light.
