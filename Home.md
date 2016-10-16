@@ -8,6 +8,8 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2016-10-16** v2.2b4 is out, which fixes a few remaining issues in 2.2
+
 **2016-10-03** v2.2b3 is out, which fixes some issues related to proguard and jcommander not getting along with each other.
 
 **2016-10-02** v2.2b1 is out!
