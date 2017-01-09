@@ -55,7 +55,7 @@ It is currently in "alpha" release, and is in active development.
 
 Note: Single-instruction stepping is only supported in IDEA 14.1 and greater, and any future version of Android Studio based on IDEA 14.1 or greater. In earlier versions, attempting to single step will step to the next .line directive, instead of stepping to the next instruction.
 
-1. Manually disassemble an application using baksmali into a "src" subdirectory of a new project directory, e.g. `baksmali myapp.apk -o ~/projects/myapp/src`
+1. Manually disassemble an application using baksmali into a "src" subdirectory of a new project directory, e.g. `baksmali d myapp.apk -o ~/projects/myapp/src`
 2. In IDEA, import a new project, and select the project directory. e.g. `~/projects/myapp`
 3. Use the "Create project from existing sources" option when importing the project
 4. Once the project has been created, right click on the src directory and select "Mark Directory As->Sources Root"
