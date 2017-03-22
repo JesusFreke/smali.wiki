@@ -8,6 +8,10 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2017-03-22** 
+* [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.2.0.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.2.0.jar) v2.2.0 is out, which is the first non-beta release of the new v2.2 stuff. This version contains significant changes to the command line interface, so be sure to read `smali help`/`baksmali help`, and take a look at [the wiki page](https://github.com/JesusFreke/smali/wiki/SmaliBaksmali2.2)
+* [smalidea v0.04](https://bitbucket.org/JesusFreke/smali/downloads/smalidea-0.04.zip) is out. It has a few bug fixes, and most importantly, works with recent versions of IDEA.
+
 **2016-10-16** v2.2b4 is out, which fixes a few remaining issues in 2.2
 
 **2016-10-03** v2.2b3 is out, which fixes some issues related to proguard and jcommander not getting along with each other.
