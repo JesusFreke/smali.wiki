@@ -2,7 +2,7 @@
 
 This is possibly an incomplete list. If you encounter something that is missing, feel free to leave a comment and I'll add it on
 
-  * jdk (1.5 or 1.6 should be fine)
+  * jdk (8)
   * git
 
 Everything else should be downloaded by gradle/gradlew
