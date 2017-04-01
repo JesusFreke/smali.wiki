@@ -8,6 +8,8 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2017-03-31** [smalidea v0.05](https://bitbucket.org/JesusFreke/smali/downloads/smalidea-0.05.zip) is out. This version fixes an issue that prevented watches on registers from working in methods with switch statements.
+
 **2017-03-22** 
 * [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.2.0.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.2.0.jar) v2.2.0 is out, which is the first non-beta release of the new v2.2 stuff. This version contains significant changes to the command line interface, so be sure to read `smali help`/`baksmali help`, and take a look at [the wiki page](https://github.com/JesusFreke/smali/wiki/SmaliBaksmali2.2)
 * [smalidea v0.04](https://bitbucket.org/JesusFreke/smali/downloads/smalidea-0.04.zip) is out. It has a few bug fixes, and most importantly, works with recent versions of IDEA.
