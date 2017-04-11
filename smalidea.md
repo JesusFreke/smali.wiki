@@ -6,11 +6,11 @@ It is currently in "alpha" release, and is in active development.
 
 [![](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)](https://raw.githubusercontent.com/wiki/JesusFreke/smali/smalidea.png)
 
-##News
+## News
 * 2016-02-27 - v0.03 is out. This is mostly a stability/bug fix release, with no significant new functionality.
 
-##Features
-###Current Features
+## Features
+### Current Features
 * Syntax Highlighting/Syntax Errors
 * Bytecode level debugging
   * Breakpoints
@@ -24,7 +24,7 @@ It is currently in "alpha" release, and is in active development.
 * Issue reporting - easily create a new github issue from the error dialog
   * [![](https://raw.githubusercontent.com/wiki/JesusFreke/smali/error.png)](https://raw.githubusercontent.com/wiki/JesusFreke/smali/error.png)
 
-###Planned Features
+### Planned Features
 * Auto-complete (instruction names, class/method/field references, etc.)
 * Compile support for smali-only projects
 * Robust error detection (e.g. full bytecode verification)
@@ -36,7 +36,7 @@ It is currently in "alpha" release, and is in active development.
 * Show all registers with a value in "locals" pane
 * Ability to set the value of a register in "watch" pane
 
-###Potential Features
+### Potential Features
 * Compile support for mixed smali+java projects
 * "Introduce new register" intention
 * Import (and deodex) device framework as new module (or new sdk??)
