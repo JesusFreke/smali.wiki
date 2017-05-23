@@ -8,6 +8,8 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2017-05-23** [smali/baksmali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.2.0.jar) is out. This version adds support for deodexing O system images that use vdex files, and has a few other minor improvements and bug fixes.
+
 **2017-03-31** [smalidea v0.05](https://bitbucket.org/JesusFreke/smali/downloads/smalidea-0.05.zip) is out. This version fixes an issue that prevented watches on registers from working in methods with switch statements.
 
 **2017-03-22** 
