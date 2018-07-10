@@ -9,7 +9,7 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 
 ### News ###
 **2018-06-12** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.2.4.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.2.4.jar) v2.2.4 is out. This version
-adds support for dex versions 037 and 038
+adds support for dex versions 037, 038 and 039
 
 
 **2017-10-30** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.2.2.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.2.2.jar) v2.2.2 is out. This is a minor
