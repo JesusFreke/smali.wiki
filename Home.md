@@ -8,6 +8,16 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2018-08-28** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.2.5.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.2.5.jar) v2.2.5 is out
+* Support for 8.1 oat files, thanks to [Albert Gorski](https://github.com/agorski3)
+* Multiple API improvements and bugfixes, thanks to [Lanchon](https://github.com/lanchon)
+* Restructing of most util classes from util module to dexlib2 module
+  * The util module is now mostly for utilities needed by both smali/baksmali, but aren't necessarily relevant to someone who is linking against just the dexlib2 library. E.g. command line parsing utilities, etc.
+* A fix for how 45cc instructions (invoke-polymorphic) are parsed, thanks to [Albert Gorski](https://github.com/agorski3)
+* Added support for missing method handle types, thanks to [Albert Gorski](https://github.com/agorski3)
+* Some code cleanup, thanks to [A4Vision](https://github.com/A4Vision)
+
+
 **2018-06-12** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.2.4.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.2.4.jar) v2.2.4 is out. This version
 adds support for dex versions 037, 038 and 039
 
