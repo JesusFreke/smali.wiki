@@ -66,3 +66,14 @@ Note: Single-instruction stepping is only supported in IDEA 14.1 and greater, an
 9. Run->Debug
 10. The application should pause if/when the breakpoint is hit, at which point you can single step, add watches, etc.
 
+or do the following in recent Android Studio 3.2:
+
+1. Manually disassemble an application using baksmali into a "src" subdirectory of a new project directory, e.g. `baksmali d myapp.apk -o ~/projects/myapp/src`
+2. In Android Studio, close your current project and select "Open an existing Android Studio project".
+3. Once the project has been created, right click on the src directory and select "Mark Directory As->Sources Root"
+4. Make sure your app has `android:debuggable="true"` in Android Manifest. Turn on "USB debugging" and use "Select debug app" to select your app in "Developer options" on Android device
+5. Start your application and forward JDWP service to localhost using `adb forward tcp:8700 jdwp:$(timeout 0.5 adb jdwp | tail -n 1)`
+6. In Android Studio, Create a new "Remote" debug configuration (Run->Edit Configurations), and change the debug port to 8700
+7. In Android Studio, select Run -> Debug
+8. The application should pause if/when the breakpoint is hit, at which point you can single step, add watches, etc.
+
