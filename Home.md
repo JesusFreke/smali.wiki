@@ -8,6 +8,10 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2019-01-23** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.2.6.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.2.6.jar) v2.2.6 is out
+* [Changes](https://github.com/JesusFreke/smali/commits/v2.2.6)
+
+
 **2018-08-28** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.2.5.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.2.5.jar) v2.2.5 is out
 * Support for 8.1 oat files, thanks to [Albert Gorski](https://github.com/agorski3)
 * Multiple API improvements and bugfixes, thanks to [Lanchon](https://github.com/lanchon)
