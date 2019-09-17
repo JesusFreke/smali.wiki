@@ -8,6 +8,14 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2019-09-17** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.3.2.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.3.2.jar) v2.3.2 is out.
+* Added support for new quoted syntax for class and member names, which allows for spaces in these names
+  - Support for member/class names with spaces is being added in the next dex version/api level
+  - e.g. ``Lmy/class;->`member name with spaces`()V`` or ``Lmy/`class with spaces`;``
+  - The new quote syntax can be used anywhere, but spaces are only allowed when assembling with api level 30 or higher (note: api 30 is a placeholder for whatever api level the new dex format gets released in -- which will likely end up being api 30)
+* Rework the array payload element width checks to properly handle all cases
+* [Changes](https://github.com/JesusFreke/smali/commits/v2.3.2)
+
 **2019-08-29** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.3.1.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.3.1.jar) v2.3.1 is out.
 * Fix an issue with array payload width validation, thanks to [melkonyan](https://github.com/melkonyan)
 * Some minor api changes in DexBackedDexFile, to use the DexBacked-specific type for some sections
