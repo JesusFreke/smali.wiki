@@ -8,6 +8,15 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2019-08-29** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.3.1.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.3.1.jar) v2.3.1 is out.
+* Fix an issue with array payload width validation, thanks to [melkonyan](https://github.com/melkonyan)
+* Some minor api changes in DexBackedDexFile, to use the DexBacked-specific type for some sections
+* Gracefully handle a corner case involving array payload instructions with element width of 0
+* Improved some error messages related to finding embedded dex files in an oat file
+* Switched some lambdas to anonymous inner classes, to resolve some issues when running on Android P
+* Fixed an issue parsing method handle references
+* [Changes](https://github.com/JesusFreke/smali/commits/v2.3.1)
+
 **2019-08-07** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.3.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.3.jar) v2.3 is out.
 * This release adds support for the new cdex file format in Android P, and a few other changes required to support deodexing Android P images.
 * The were a few breaking changes in dexlib2's api. e.g.
