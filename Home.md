@@ -8,6 +8,10 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2019-09-19** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.3.3.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.3.3.jar) v2.3.3 is out.
+* This fixes a [severe parsing issue](https://github.com/JesusFreke/smali/issues/725) in smali
+* [Changes](https://github.com/JesusFreke/smali/commits/v2.3.3)
+
 **2019-09-17** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.3.2.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.3.2.jar) v2.3.2 is out.
 * Added support for new quoted syntax for class and member names, which allows for spaces in these names
   - Support for member/class names with spaces is being added in the next dex version/api level
