@@ -8,6 +8,15 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2020-02-05** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.4.0.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.4.0.jar) v2.4.0 is out.
+* Adds support for the new hidden restriction api flags introduced for framework dex files in Android 10
+  * This includes a backwards-incompatible change to the [Method](https://github.com/JesusFreke/smali/blob/v2.4.0/dexlib2/src/main/java/org/jf/dexlib2/iface/Method.java) and [Field](https://github.com/JesusFreke/smali/blob/v2.4.0/dexlib2/src/main/java/org/jf/dexlib2/iface/Field.java) interfaces, which now have a new getHiddenApiRestrictions method.
+* Several small fixes and improvements to the rewriter functionality
+  * Thanks to [Lanchon](https://github.com/Lanchon) for the bug reports/suggestions!
+  * This includes a [backwards-incompatible change](https://github.com/JesusFreke/smali/commit/12b95235e3ccf4e71243b728e7e168c34397fbc3) to move the DexFile rewriter from [DexRewriter](https://github.com/JesusFreke/smali/blob/v2.4.0/dexlib2/src/main/java/org/jf/dexlib2/rewriter/DexRewriter.java) to the [RewriterModule](https://github.com/JesusFreke/smali/blob/v2.4.0/dexlib2/src/main/java/org/jf/dexlib2/rewriter/RewriterModule.java), for consistency will all the other rewriters.
+* Added a new [DexBackedDexFile constructor](https://github.com/JesusFreke/smali/commit/b7a1052c66edecb864ce3db7d1b85453594ae9a3) that accepts a DexBuffer. Thanks [huaxin-gg](https://github.com/Huaxin-gg)!
+* [Changes](https://github.com/JesusFreke/smali/commits/v2.4.0)
+
 **2019-09-19** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.3.3.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.3.3.jar) v2.3.3 is out.
 * This fixes a [severe parsing issue](https://github.com/JesusFreke/smali/issues/725) in smali
 * [Changes](https://github.com/JesusFreke/smali/commits/v2.3.3)
