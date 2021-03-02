@@ -8,6 +8,20 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2021-03-01** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.0.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.5.0.jar) v2.5.0 is out.
+* Adds support for the additional `test-api` hidden restriction api flag added in Android 11
+* Adds support for disassembling dex files that have identifiers with spaces, using the backtick syntax: `` `identifier with spaces` ``
+  * Support for this was previously added to smali and the smali language, but the disassembly part of the equation hadn't been implemented yet.
+  * This introduces the new [DexFormatter](https://github.com/JesusFreke/smali/blob/master/dexlib2/src/main/java/org/jf/dexlib2/formatter/DexFormatter.java) and [DexFormattedWriter](https://github.com/JesusFreke/smali/blob/master/dexlib2/src/main/java/org/jf/dexlib2/formatter/DexFormattedWriter.java) classes in dexlib2, and deprecates the old ReferenceUtil and EncodedValueUtils classes.
+  * This also introduces the new [BaksmaliFormatter](https://github.com/JesusFreke/smali/blob/master/baksmali/src/main/java/org/jf/baksmali/formatter/BaksmaliFormatter.java) and [BaksmaliWriter](https://github.com/JesusFreke/smali/blob/master/baksmali/src/main/java/org/jf/baksmali/formatter/BaksmaliWriter.java) classes in baksmali, which replaces some older classes that have now been removed.
+    * All the [Renderer/*Renderer](https://github.com/JesusFreke/smali/tree/9ce00aae9c2d662f2a1e27990f82ca945b35488e/baksmali/src/main/java/org/jf/baksmali/Renderers) classes are removed
+    * The [ReferenceFormatter](https://github.com/JesusFreke/smali/blob/9ce00aae9c2d662f2a1e27990f82ca945b35488e/baksmali/src/main/java/org/jf/baksmali/Adaptors/ReferenceFormatter.java) class is removed
+    * The [EncodedValueAdapter](https://github.com/JesusFreke/smali/blob/9ce00aae9c2d662f2a1e27990f82ca945b35488e/baksmali/src/main/java/org/jf/baksmali/Adaptors/EncodedValue/EncodedValueAdaptor.java) and [related classes](https://github.com/JesusFreke/smali/tree/9ce00aae9c2d662f2a1e27990f82ca945b35488e/baksmali/src/main/java/org/jf/baksmali/Adaptors/EncodedValue) are removed
+  * [BaksmaliWriter](https://github.com/JesusFreke/smali/blob/master/baksmali/src/main/java/org/jf/baksmali/formatter/BaksmaliWriter.java) is now the main output writer that is passed around everywhere in baksmali, instead of [IndentingWriter](https://github.com/JesusFreke/smali/blob/master/dexlib2/src/main/java/org/jf/util/IndentingWriter.java).
+* Fixed [a bug on mac](https://github.com/JesusFreke/smali/pull/789) where some unicode characters in file paths are treated as the same character (Thanks to [tlundeen](https://github.com/tlundeen) for reporting and submitting an initial fix -- even though I ended up not using it :))
+* A number of updates to the gradle build, to fix some deprecations and add support for compiling with a java 11 jdk
+* [Changes](https://github.com/JesusFreke/smali/commits/v2.5.0)
+
 **2020-02-05** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.4.0.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.4.0.jar) v2.4.0 is out.
 * Adds support for the new hidden restriction api flags introduced for framework dex files in Android 10
   * This includes a backwards-incompatible change to the [Method](https://github.com/JesusFreke/smali/blob/v2.4.0/dexlib2/src/main/java/org/jf/dexlib2/iface/Method.java) and [Field](https://github.com/JesusFreke/smali/blob/v2.4.0/dexlib2/src/main/java/org/jf/dexlib2/iface/Field.java) interfaces, which now have a new getHiddenApiRestrictions method.
