@@ -8,7 +8,12 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
-**2021-03-02** [[smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.1.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.5.1.jar) [v2.5.1](https://github.com/JesusFreke/smali/tree/v2.5.1) is out.
+**2021-03-02** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.2.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.5.2.jar) [v2.5.2](https://github.com/JesusFreke/smali/tree/v2.5.2) is out.
+* [Fixes an issue](https://github.com/JesusFreke/smali/issues/805) where some character encoded values were disassembled incorrectly.
+* baksmali and smali now depend on dexlib2 via an api dependency (Thanks to [Lanchon](https://github.com/Lanchon) for [pointing this out](https://github.com/JesusFreke/smali/commit/53b52f023d7d041738bb58ac181901234a2bd5f5#r47777105))
+* [Changes](https://github.com/JesusFreke/smali/commits/v2.5.2)
+
+**2021-03-02** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.1.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.5.1.jar) [v2.5.1](https://github.com/JesusFreke/smali/tree/v2.5.1) is out.
 * [Fixes an issue](https://github.com/JesusFreke/smali/pull/804) when running smali with a java 6-8 jdk (Thanks [iBotPeaches](https://github.com/iBotPeaches)!)
 * [Changes](https://github.com/JesusFreke/smali/commits/v2.5.1)
 
