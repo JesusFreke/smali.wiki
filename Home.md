@@ -8,6 +8,10 @@ Curious what the smali format looks like? Here's a quick [HelloWorld example](ht
 <i><h2>Got questions/comments? Need help? Come hang out in <a href='http://webchat.freenode.net/?channels=smali'>#smali</a> on freenode.</h2></i>
 
 ### News ###
+**2021-03-02** [[smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.1.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.5.1.jar) [v2.5.1](https://github.com/JesusFreke/smali/tree/v2.5.1) is out.
+* [Fixes an issue](https://github.com/JesusFreke/smali/pull/804) when running smali with a java 6-8 jdk (Thanks [iBotPeaches](https://github.com/iBotPeaches)!)
+* [Changes](https://github.com/JesusFreke/smali/commits/v2.5.1)
+
 **2021-03-01** [smali](https://bitbucket.org/JesusFreke/smali/downloads/smali-2.5.0.jar)/[baksmali](https://bitbucket.org/JesusFreke/smali/downloads/baksmali-2.5.0.jar) [v2.5.0](https://github.com/JesusFreke/smali/tree/v2.5.0) is out.
 * Adds support for the additional `test-api` hidden restriction api flag added in Android 11
 * Adds support for disassembling dex files that have identifiers with spaces, using the backtick syntax: `` `identifier with spaces` ``
